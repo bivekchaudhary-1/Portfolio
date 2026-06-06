@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bivek Chaudhary – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span>B</span><span>C</span>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== NAV ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">BC<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#certifications" class="nav-link">Certs</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for work
+      </div>
+      <h1 class="hero-name">
+        <span class="line">Hi, I'm</span>
+        <span class="line name-highlight">Bivek Chaudhary</span>
+      </h1>
+      <p class="hero-tagline">Designer &amp; Data Analyst</p>
+      <p class="hero-sub">Crafting digital experiences from <strong>Kathmandu</strong> — passionate about design, data, and storytelling through visuals.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:bivekchaudhary377@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:9812522861" title="Phone"><i class="fas fa-phone"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <div class="avatar-initials">BC</div>
+        </div>
+        <svg class="ring-svg" viewBox="0 0 300 300">
+          <circle cx="150" cy="150" r="140" fill="none" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="6 4"/>
+        </svg>
+        <div class="floating-tag tag-1"><i class="fas fa-pen-nib"></i> Figma</div>
+        <div class="floating-tag tag-2"><i class="fas fa-video"></i> Video</div>
+        <div class="floating-tag tag-3"><i class="fab fa-python"></i> Python</div>
+        <div class="floating-tag tag-4"><i class="fas fa-chart-bar"></i> Data</div>
+      </div>
+      <svg width="0" height="0">
+        <defs>
+          <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#6c63ff"/>
+            <stop offset="100%" style="stop-color:#f72585"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <a href="#about" class="scroll-down">
+      <span>Scroll</span>
+      <i class="fas fa-arrow-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a <strong>21-year-old</strong> tech enthusiast from Kathmandu currently pursuing <strong>BSc (Hons) Information Technology</strong> at Techspire College. I blend creative design with analytical thinking to build meaningful digital experiences.</p>
+          <p>My passion lies at the intersection of <strong>UI/UX design</strong>, <strong>data analysis</strong>, and <strong>visual storytelling</strong> — whether that's through a beautifully crafted interface, a compelling video, or an insightful dataset.</p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Kathmandu, Nepal</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <span class="info-label">Studying</span>
+                <span class="info-value">BSc.IT – Techspire College</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <span class="info-label">Phone</span>
+                <span class="info-value">9812522861</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">bivekchaudhary377@gmail.com</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">3<span class="plus">+</span></span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">3<span class="plus">+</span></span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2<span class="plus">+</span></span>
+            <span class="stat-label">Years in IT</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Active Clubs</span>
+          </div>
+          <div class="interests-card">
+            <h4>Core Interests</h4>
+            <div class="interest-tags">
+              <span><i class="fas fa-video"></i> Video Editing</span>
+              <span><i class="fas fa-camera"></i> Cinematography</span>
+              <span><i class="fas fa-palette"></i> Graphic Design</span>
+              <span><i class="fas fa-chart-line"></i> Data Analysis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-col">
+          <h3 class="skills-col-title"><i class="fas fa-code"></i> Technical Skills</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item" data-level="85">
+              <div class="skill-bar-header">
+                <span class="skill-name"><i class="fas fa-pen-nib"></i> Figma</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-level="75">
+              <div class="skill-bar-header">
+                <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-level="70">
+              <div class="skill-bar-header">
+                <span class="skill-name"><i class="fab fa-java"></i> Java</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w:70%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-level="80">
+              <div class="skill-bar-header">
+                <span class="skill-name"><i class="fab fa-html5"></i> HTML / CSS</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-level="65">
+              <div class="skill-bar-header">
+                <span class="skill-name"><i class="fas fa-chart-bar"></i> Data Analysis</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w:65%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-col">
+          <h3 class="skills-col-title"><i class="fas fa-user"></i> Soft Skills</h3>
+          <div class="soft-skills-grid">
+            <div class="soft-skill-card">
+              <div class="soft-skill-icon"><i class="fas fa-video"></i></div>
+              <span>Videography</span>
+            </div>
+            <div class="soft-skill-card">
+              <div class="soft-skill-icon"><i class="fas fa-clock"></i></div>
+              <span>Time Management</span>
+            </div>
+            <div class="soft-skill-card">
+              <div class="soft-skill-icon"><i class="fas fa-ear-listen"></i></div>
+              <span>Active Listener</span>
+            </div>
+            <div class="soft-skill-card">
+              <div class="soft-skill-icon"><i class="fas fa-users"></i></div>
+              <span>Team Player</span>
+            </div>
+            <div class="soft-skill-card">
+              <div class="soft-skill-icon"><i class="fas fa-lightbulb"></i></div>
+              <span>Creative Thinking</span>
+            </div>
+            <div class="soft-skill-card">
+              <div class="soft-skill-icon"><i class="fas fa-camera-retro"></i></div>
+              <span>Cinematography</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">My Work</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon-wrap">
+            <i class="fas fa-car"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tech">Arduino</div>
+            <h3 class="project-title">Bluetooth Control Car</h3>
+            <p class="project-desc">Built a remote-controlled car using Arduino and a Bluetooth module, programmed to receive and execute directional commands wirelessly via a mobile app.</p>
+          </div>
+          <div class="project-footer">
+            <span class="project-tag">Hardware</span>
+            <span class="project-tag">IoT</span>
+            <span class="project-tag">Arduino</span>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-icon-wrap">
+            <i class="fas fa-globe"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tech">HTML / CSS / JavaScript</div>
+            <h3 class="project-title">Cultural Website</h3>
+            <p class="project-desc">Designed and developed a cultural showcase website featuring interactive galleries, smooth CSS animations, and fully responsive layout to celebrate Nepali heritage.</p>
+          </div>
+          <div class="project-footer">
+            <span class="project-tag">Frontend</span>
+            <span class="project-tag">Design</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon-wrap">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tech">Java</div>
+            <h3 class="project-title">Hall Booking System</h3>
+            <p class="project-desc">Created a full-featured hall booking management system in Java with user authentication, booking calendar, availability checker, and admin panel.</p>
+          </div>
+          <div class="project-footer">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">OOP</span>
+            <span class="project-tag">System Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2024 – Present</div>
+            <h3>BSc (Hons) Information Technology</h3>
+            <p class="timeline-institution">Techspire College, New Baneshwor</p>
+            <p class="timeline-sub">Affiliated with Asia Pacific University, Malaysia</p>
+            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2021 – 2023</div>
+            <h3>+2 (Higher Secondary)</h3>
+            <p class="timeline-institution">United Education Academy</p>
+            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2021</div>
+            <h3>Secondary School (SEE)</h3>
+            <p class="timeline-institution">Little Angels' Secondary School</p>
+            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Training &amp; Achievements</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-pen-nib"></i></div>
+          <div class="cert-body">
+            <h4>Figma</h4>
+            <p>Intermediate Training</p>
+            <span class="cert-badge">Design</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fab fa-java"></i></div>
+          <div class="cert-body">
+            <h4>Java</h4>
+            <p>Intermediate Training</p>
+            <span class="cert-badge">Programming</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <div class="cert-body">
+            <h4>Python</h4>
+            <p>Intermediate Training</p>
+            <span class="cert-badge">Programming</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-top: 4rem;">
+        <span class="section-label">Beyond Academics</span>
+        <h2 class="section-title">Extra-Curricular</h2>
+      </div>
+      <div class="activities-grid">
+        <div class="activity-card">
+          <div class="activity-icon"><i class="fas fa-music"></i></div>
+          <h4>Music Club</h4>
+          <p>Active member exploring music and creative expression.</p>
+        </div>
+        <div class="activity-card">
+          <div class="activity-icon"><i class="fas fa-mountain"></i></div>
+          <h4>Hiking Club</h4>
+          <p>Adventures through Nepal's scenic trails and mountains.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Let's Connect</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">Have a project in mind, want to collaborate, or just want to say hi? My inbox is always open.</p>
+          <div class="contact-items">
+            <a href="mailto:bivekchaudhary377@gmail.com" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">bivekchaudhary377@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:9812522861" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+977 9812522861</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="mailto:bivekchaudhary377@gmail.com" class="social-btn" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="#" class="social-btn" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-btn" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+          <div class="references-note">
+            <i class="fas fa-user-tie"></i>
+            <span><strong>References</strong> available on request.</span>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+            </button>
+            <div id="formMsg" class="form-message" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">BC<span class="dot">.</span></div>
+        <nav class="footer-nav">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bivek Chaudhary. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color:#f72585;"></i> in Kathmandu</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
