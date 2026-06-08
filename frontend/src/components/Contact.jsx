@@ -99,10 +99,6 @@ export default function Contact() {
               <a href="https://github.com/bivekchaudhary-1" target="_blank" rel="noopener" className="c-soc"><i className="fab fa-github"/></a>
             </div>
 
-            <div className="ref-box">
-              <i className="fas fa-user-tie"/>
-              <span><strong>References</strong> available on request.</span>
-            </div>
           </div>
 
           {/* ── Form ── */}

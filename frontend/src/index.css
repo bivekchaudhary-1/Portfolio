@@ -406,13 +406,6 @@ img{display:block;max-width:100%}
   display:flex;align-items:center;justify-content:center;color:var(--muted);transition:.3s;
 }
 .c-soc:hover{background:var(--grad);border-color:transparent;color:#fff;transform:translateY(-3px)}
-.ref-box{
-  display:flex;align-items:center;gap:9px;
-  padding:.9rem 1.1rem;border-radius:var(--r);font-size:.84rem;color:var(--muted);
-  background:rgba(61,158,140,.06);border:1px solid rgba(61,158,140,.14);
-}
-.ref-box i{color:var(--teal)}
-.ref-box strong{color:var(--text)}
 /* form */
 .c-form{display:flex;flex-direction:column;gap:1.2rem}
 .f-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
